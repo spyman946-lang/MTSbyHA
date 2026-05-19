@@ -1,0 +1,58 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MTS Belarus",
+        "description": "Use the same password as in the My MTS app or Internet Helper (*111*17#). Add multiple accounts by running «Add integration» again for each line or cabinet.",
+        "data": {
+          "account_name": "Account label (optional, for multiple accounts)",
+          "phone": "Phone number (9 digits without +375)",
+          "password": "Internet Helper password",
+          "account_type": {
+            "name": "Account type",
+            "options": {
+              "auto": "Auto (PDA, then corporate)",
+              "pda": "My MTS / PDA (mobile app)",
+              "corporate": "Corporate internet helper",
+              "ordinary": "Full web helper (captcha — not recommended)"
+            }
+          },
+          "monitored_phone": "Additional number in account (optional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Login failed: {reason}",
+      "phone_format": "{reason}",
+      "cannot_connect": "Connection failed: {reason}",
+      "unknown": "Unknown error"
+    },
+    "abort": {
+      "already_configured": "Account already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "MTS Belarus",
+        "data": {
+          "scan_interval": "Update interval (seconds)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "balance": { "name": "Balance" },
+      "bonus": { "name": "Bonus points" },
+      "traffic_remaining": { "name": "Data remaining" },
+      "traffic_night": { "name": "Night data remaining" },
+      "minutes_remaining": { "name": "Minutes remaining" },
+      "sms_remaining": { "name": "SMS remaining" },
+      "debt": { "name": "Debt" },
+      "monthly_spend": { "name": "Monthly spend" },
+      "monthly_fee": { "name": "Monthly fee" },
+      "credit_limit": { "name": "Credit limit" }
+    }
+  }
+}

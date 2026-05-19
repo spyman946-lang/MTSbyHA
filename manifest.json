@@ -1,0 +1,12 @@
+{
+  "domain": "mts_by",
+  "name": "МТС Беларусь",
+  "codeowners": ["@local"],
+  "config_flow": true,
+  "documentation": "https://github.com/local/mts-by-homeassistant",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/local/mts-by-homeassistant/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
